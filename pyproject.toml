@@ -194,6 +194,8 @@ ban-relative-imports = "parents"
 strict = false
 
 [tool.ruff.format]
+# Keep Ruff 0.16 from rewriting fenced examples in docs and append-only logs.
+exclude = ["*.md"]
 quote-style = "double"
 indent-style = "space"
 docstring-code-format = true
